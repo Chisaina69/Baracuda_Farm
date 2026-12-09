@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand palette */
+  --color-ink: #2b261f;
+  --color-ink-soft: #3b342a;
+  --color-bone: #f5eedf;
+  --color-bone-dim: #eadfcf;
+  --color-ember: #b8482d;
+  --color-ember-dark: #913a25;
+  --color-yolk: #e1ad4d;
+  --color-scale: #3e6244;
+  --color-scale-light: #b3c58a;
+  --color-forest: #263b2b;
+  --color-leaf: #d3dfac;
+  --color-ash: #75695c;
+
+  --font-display: "Bree Serif", Georgia, serif;
+  --font-body: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-tag: "Space Mono", ui-monospace, monospace;
+
+  --animate-marquee: marquee 26s linear infinite;
+  --animate-rise: rise 0.7s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+@keyframes rise {
+  from { opacity: 0; transform: translateY(18px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    background-color: var(--color-bone);
+    color: var(--color-ink);
+    font-family: var(--font-body);
+  }
+  ::selection {
+    background-color: var(--color-ember);
+    color: var(--color-bone);
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-scale);
+    outline-offset: 3px;
+  }
+}
+
+@layer utilities {
+  .clip-notch {
+    border-radius: 0.5rem;
+    clip-path: none;
+  }
+  .clip-slash {
+    clip-path: polygon(0 12%, 100% 0, 100% 88%, 0% 100%);
+  }
+  .text-stroke-ink {
+    -webkit-text-stroke: 1.5px var(--color-ink);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
