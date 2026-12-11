@@ -26,7 +26,7 @@ export default function About() {
             </h2>
             <div className="space-y-4 font-body text-ash text-base sm:text-lg leading-relaxed max-w-xl">
               <p>
-                Baracuda started with a simple idea: chicken in Kitengela
+                Baracuda started with a simple idea: chicken in Kitengela and Nairobi
                 should be fresh, fairly priced, and easy to order — no
                 middlemen, no stale stock, no guessing games.
               </p>
