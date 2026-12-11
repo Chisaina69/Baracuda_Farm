@@ -23,7 +23,7 @@ const features = [
   {
     icon: Truck,
     title: "Fast in Kitengela",
-    desc: "Order on WhatsApp and we'll sort out quick delivery around Kitengela town.",
+    desc: "Order on WhatsApp and we'll sort out quick delivery around Kitengela town and Nairobi.",
   },
 ];
 
